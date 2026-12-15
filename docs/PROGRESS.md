@@ -4,7 +4,7 @@ Tracks each phase from [`BUILD_PROMPTS.md`](../BUILD_PROMPTS.md). Update this fi
 
 | Phase | Status | PR | Notes |
 |---|---|---|---|
-| 0. Plan | Ready to merge | [#1](https://github.com/bsandipan88/CardGuru/pull/1) | `docs/ARCHITECTURE.md` v0.3 with open questions decided, `CLAUDE.md` written. |
+| 0. Plan | Done (merged 24 Oct 2026) | [#1](https://github.com/bsandipan88/CardGuru/pull/1) | `docs/ARCHITECTURE.md` v0.3 with open questions decided, `CLAUDE.md` written. |
 | 1. Monorepo foundation | Not started | | |
 | 2. Rules engine and data model | Not started | | |
 | 3. API | Not started | | |
