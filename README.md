@@ -2,6 +2,8 @@
 
 **Know what your cards can do for you, and use the right one every time.**
 
+> **Status: case study, paused at design stage (Dec 2026).** There is no application code. See [Why it's paused](#why-its-paused) and [How this was built](#how-this-was-built).
+
 CardGuru is a mobile and web app for credit and debit card holders in India. You tell it which cards you have, and it tells you:
 
 - **which card to use before you pay**, with the maths shown
@@ -27,6 +29,17 @@ You can also just ask a question in plain English, like *"Which card should I us
 | Phase 1: monorepo foundation | Not started |
 
 Progress is tracked in [`docs/PROGRESS.md`](docs/PROGRESS.md). Each phase is built from a prompt in [`BUILD_PROMPTS.md`](BUILD_PROMPTS.md).
+
+---
+
+## Why it's paused
+
+I paused CardGuru in December 2026, before writing any code, for two reasons.
+
+- **Neutral, verified tools already exist.** Free Indian card-comparison sites such as [CardMasters](https://www.producthunt.com/products/cardmasters) and [CardCheck](https://uk.trustpilot.com/review/cardcheck.in) already offer rankings without affiliate bias and terms checked against issuer documents. Those were CardGuru's two main differentiators.
+- **The full design holds personal financial data.** Card holdings and spend estimates make DPDP compliance a large, ongoing cost for a solo founder.
+
+If I resume it, the first step is 10 user interviews to test whether an "ask before you pay" answer beats these sites, before any code.
 
 ---
 
@@ -122,6 +135,14 @@ Each phase has exit criteria in [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md#7-
 ## Getting started
 
 There is nothing to install or run yet. Local setup steps will be added here in Phase 1, when the monorepo scaffold lands.
+
+---
+
+## How this was built
+
+- I wrote the phase-by-phase brief in [`BUILD_PROMPTS.md`](BUILD_PROMPTS.md). Claude Code drafted the architecture, this README and `CLAUDE.md` from it, which is why most commits show Claude as the author.
+- I made four product calls directly, recorded as "Answered" in [ARCHITECTURE.md section 8](docs/ARCHITECTURE.md#8-decisions-on-open-questions): write `CLAUDE.md` before Phase 1; users enter spend estimates instead of sharing bank data; no affiliate income, so rankings stay neutral; support both cloud and local development.
+- The other 12 decisions are the AI's recommended defaults, accepted without objection. They are open for review.
 
 ---
 
