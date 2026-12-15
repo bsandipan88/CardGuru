@@ -2,7 +2,7 @@
 
 | Field | Value |
 |---|---|
-| Status | v0.3, open questions answered. Ready to merge and start Phase 1. |
+| Status | v0.3, open questions answered. Merged in PR #1 on 24 Oct 2026. Phase 1 not started. |
 | Date | 2026-10-14 |
 | Scope | Architecture only. No application code exists yet. |
 | Inputs | [`BUILD_PROMPTS.md`](../BUILD_PROMPTS.md) (phases 0 to 10) and [`CLAUDE.md`](../CLAUDE.md) (non-negotiable rules and conventions). |
@@ -708,7 +708,7 @@ sequenceDiagram
 
 ### 5.2 DPDP controls
 
-| Requirement | How CardGuru meets it |
+| Requirement | Planned control (not built yet) |
 |---|---|
 | Notice before consent | Versioned `notices` per language, shown during onboarding. Each consent row records the notice version. |
 | Specific, informed consent | Separate toggles per purpose. Nothing pre-ticked. Only `core_service` is required. |
@@ -799,7 +799,7 @@ flowchart LR
 
 | Phase | Name | Main deliverables | Exit criteria |
 |---|---|---|---|
-| 0 | Plan | This document, answers to section 8, `CLAUDE.md` | Done in PR #1 once merged |
+| 0 | Plan | This document, answers to section 8, `CLAUDE.md` | Done in PR #1 (merged 24 Oct 2026) |
 | 1 | Monorepo foundation | pnpm and Turbo, `apps/*`, `workers/*`, `packages/*` (plus `packages/db`), Docker Compose, lint, format and TS strict, CI, `.env.example`, README setup, `docs/PROGRESS.md` | One command starts every app, and each shows a health check. CI green. |
 | 2 | Rules engine and data model | `packages/rules-engine` (5 functions), Drizzle schema for section 3, rule status flow, demo seed only | Engine coverage at 95% or more, table-driven tests, exclusion constraint tested, no real bank data in the seed |
 | 3 | API | Passkeys, phone verification with a mock SMS provider, device binding, risk scoring, step-up, all endpoint groups, zod, rate limits, audit log, OpenAPI, typed client in `packages/shared` | Integration test for every endpoint. Threat model written. |
